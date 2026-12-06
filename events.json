@@ -1,12 +1,5 @@
 [
   {
-    "title": "Ethereum upgrade",
-    "asset": "ETH",
-    "impact": "High",
-    "event_time": "2026-12-03T14:00:00Z",
-    "source": "manual"
-  },
-  {
     "title": "Average Hourly Earnings m/m",
     "asset": "USD",
     "impact": "High",
