@@ -1,33 +1,5 @@
 [
   {
-    "title": "Federal Funds Rate",
-    "asset": "USD",
-    "impact": "High",
-    "event_time": "2026-12-09T19:00:00Z",
-    "source": "forexfactory"
-  },
-  {
-    "title": "FOMC Economic Projections",
-    "asset": "USD",
-    "impact": "High",
-    "event_time": "2026-12-09T19:00:00Z",
-    "source": "forexfactory"
-  },
-  {
-    "title": "FOMC Statement",
-    "asset": "USD",
-    "impact": "High",
-    "event_time": "2026-12-09T19:00:00Z",
-    "source": "forexfactory"
-  },
-  {
-    "title": "FOMC Press Conference",
-    "asset": "USD",
-    "impact": "High",
-    "event_time": "2026-12-09T19:30:00Z",
-    "source": "forexfactory"
-  },
-  {
     "title": "Core CPI m/m",
     "asset": "USD",
     "impact": "High",
